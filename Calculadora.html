@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="imc-form">
+      <h1>Calculadora de IMC</h1>
+      <form id="calc-form">
+        <div>
+          <label for="campoNome">Nome:</label>
+          <input
+            type="text"
+            name="texto"
+            id="campoNome"
+            class="obrigatorio"
+            placeholder="Digite seu nome"
+            required
+          />
+          <span class="error-mensage"></span><br /><br />
+        </div>
+        <br />
+
+        <div>
+          <label for="campoAltura">Altura:</label>
+          <input
+            type="number"
+            name="altura"
+            id="altura"
+            class="obrigatorio"
+            step="0.01"
+            min="0.5"
+            max="2.5"
+            placeholder="Digite sua Altura"
+          />
+          <span class="error-mensage"></span><br /><br />
+        </div>
+        <br />
+
+        <div>
+          <label for="campoPeso">Peso:</label>
+          <input
+            type="number"
+            name="peso"
+            id="peso"
+            class="obrigatorio"
+            step="0.01"
+            min="1"
+            placeholder="Digite seu peso em Kg"
+          />
+          <span class="error-mensage"></span>
+        </div>
+        <br />
+
+        <input type="hidden" name="categoria" id="valorOculto" />
+        <button type="submit">Enviar!</button>
+      </form>
+      <div id="resultado"></div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
